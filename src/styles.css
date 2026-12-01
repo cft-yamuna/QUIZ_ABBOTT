@@ -100,6 +100,7 @@ button {
   left: 50%;
   position: absolute;
   top: 50%;
+  transform: translate(-50%, -50%) scale(var(--stage-scale, 1));
   transform-origin: center;
   width: 1920px;
 }

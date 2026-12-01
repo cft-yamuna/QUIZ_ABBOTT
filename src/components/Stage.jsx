@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 // Every Figma frame is 1920x1080. Screens are laid out in those exact pixels
-// and the whole stage is scaled to fit whatever display the kiosk runs on.
+// and the desktop stage is scaled to fit. CSS reflows smaller/portrait displays.
 export const STAGE_WIDTH = 1920;
 export const STAGE_HEIGHT = 1080;
 
@@ -23,7 +23,7 @@ export default function Stage({ children }) {
 
   return (
     <div className="stage-viewport">
-      <div className="stage" style={{ transform: `translate(-50%, -50%) scale(${scale})` }}>
+      <div className="stage" style={{ '--stage-scale': scale }}>
         {children}
       </div>
     </div>

@@ -30,7 +30,7 @@ export default defineConfig({
         scope: '/',
         display: 'fullscreen',
         display_override: ['fullscreen', 'standalone'],
-        orientation: 'landscape',
+        orientation: 'any',
         theme_color: NAVY,
         background_color: NAVY,
         icons: [
